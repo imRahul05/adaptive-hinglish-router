@@ -1,0 +1,45 @@
+{
+  "accuracy": 0.6619,
+  "macro_f1": 0.6728,
+  "per_class": {
+    "english": {
+      "precision": 1.0,
+      "recall": 0.5857,
+      "f1": 0.7387,
+      "support": 70
+    },
+    "hindi": {
+      "precision": 0.7414,
+      "recall": 0.6143,
+      "f1": 0.6719,
+      "support": 70
+    },
+    "hinglish": {
+      "precision": 0.4955,
+      "recall": 0.7857,
+      "f1": 0.6077,
+      "support": 70
+    }
+  },
+  "confusion": {
+    "english": {
+      "english": 41,
+      "hindi": 0,
+      "hinglish": 29
+    },
+    "hindi": {
+      "english": 0,
+      "hindi": 43,
+      "hinglish": 27
+    },
+    "hinglish": {
+      "english": 0,
+      "hindi": 15,
+      "hinglish": 55
+    }
+  },
+  "invalid_replies": 0,
+  "hard_accuracy": 0.5833,
+  "source": "Copied from the log of Kaggle notebook imrahul05/notebook7877e7d813, version 4 (T4 GPU), output of eval/score_predictions.py on data/test.csv (210 items).",
+  "lora_modules_loaded": 0
+}

@@ -1,0 +1,210 @@
+{"text": "check my account balance please", "label": "english", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "Why was my UPI payment debited twice yesterday?", "label": "english", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "send five hundred rupees to Suresh on Google Pay", "label": "english", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "my food has been out for delivery for forty minutes", "label": "english", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "Can you reorder the paneer tikka from last Friday?", "label": "english", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "the delivery guy left my order at the wrong gate", "label": "english", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "book a cab to the airport for six in the morning", "label": "english", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "How much will an auto cost from Koramangala to Indiranagar?", "label": "english", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "my driver is not picking up the call", "label": "english", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "show me trains from Delhi to Jaipur tomorrow night", "label": "english", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "Is my waitlisted ticket confirmed yet?", "label": "english", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "i want to cancel my flight and get a refund", "label": "english", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "recharge my prepaid number with the cheapest data pack", "label": "english", "script": "latin", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "My internet has been very slow since this morning.", "label": "english", "script": "latin", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "which plan gives unlimited calls for three months", "label": "english", "script": "latin", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "order my mother's blood pressure tablets again", "label": "english", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "Book an appointment with a skin specialist this weekend.", "label": "english", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "is this cough syrup available without a prescription", "label": "english", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "the shoes i ordered are one size too small", "label": "english", "script": "latin", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "How do I return a saree that came with a torn border?", "label": "english", "script": "latin", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "track my package it was supposed to arrive on monday", "label": "english", "script": "latin", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "will it rain in Mumbai this evening", "label": "english", "script": "latin", "domain": "weather", "difficulty": "normal"}
+{"text": "What is the temperature outside right now?", "label": "english", "script": "latin", "domain": "weather", "difficulty": "normal"}
+{"text": "good morning how are you doing today", "label": "english", "script": "latin", "domain": "small_talk", "difficulty": "normal"}
+{"text": "Tell me a funny joke to cheer me up.", "label": "english", "script": "latin", "domain": "small_talk", "difficulty": "normal"}
+{"text": "when will the board exam results be announced", "label": "english", "script": "latin", "domain": "education_exams", "difficulty": "normal"}
+{"text": "Help me make a study timetable for my maths exam.", "label": "english", "script": "latin", "domain": "education_exams", "difficulty": "normal"}
+{"text": "how do i update the address on my Aadhaar card", "label": "english", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "What documents are needed to apply for a PAN card?", "label": "english", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "my ration card application is still pending", "label": "english", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "i need a plumber the kitchen tap is leaking", "label": "english", "script": "latin", "domain": "home_services", "difficulty": "normal"}
+{"text": "Can someone come and service my AC tomorrow afternoon?", "label": "english", "script": "latin", "domain": "home_services", "difficulty": "normal"}
+{"text": "book a deep cleaning for my two bedroom flat", "label": "english", "script": "latin", "domain": "home_services", "difficulty": "normal"}
+{"text": "play some old Kishore Kumar songs", "label": "english", "script": "latin", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "Add this song to my workout playlist.", "label": "english", "script": "latin", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "which new movies are streaming this week", "label": "english", "script": "latin", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "I have been waiting on hold for twenty minutes and nobody has answered.", "label": "english", "script": "latin", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "your agent promised a callback but no one called", "label": "english", "script": "latin", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "I want to escalate this complaint to a senior manager.", "label": "english", "script": "latin", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "remind me to call my sister at eight tonight", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "Set a reminder for dad's medicine after lunch every day.", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "dont let me forget my anniversary next week", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "what is the price of onions in the Nashik market today", "label": "english", "script": "latin", "domain": "agriculture_mandi", "difficulty": "normal"}
+{"text": "When should I start sowing wheat this season?", "label": "english", "script": "latin", "domain": "agriculture_mandi", "difficulty": "normal"}
+{"text": "is the government giving any subsidy on fertilizer", "label": "english", "script": "latin", "domain": "agriculture_mandi", "difficulty": "normal"}
+{"text": "Find me data entry jobs near Lucknow.", "label": "english", "script": "latin", "domain": "jobs", "difficulty": "normal"}
+{"text": "my interview is tomorrow give me some tips", "label": "english", "script": "latin", "domain": "jobs", "difficulty": "normal"}
+{"text": "kindly prepone tomorrow's review call by one hour", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "can you split the restaurant bill four ways", "label": "english", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "The hotel I booked in Goa cancelled my reservation without telling me.", "label": "english", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "ok thanks", "label": "english", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "yes", "label": "english", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "no thank you", "label": "english", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "plz cancle my oder fast", "label": "english", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "wat is my balanse", "label": "english", "script": "latin", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "book 2 tickets for 25 december on the Rajdhani", "label": "english", "script": "latin", "domain": "train_flight", "difficulty": "hard"}
+{"text": "transfer 1500 to account ending 4432", "label": "english", "script": "latin", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "is Swiggy down right now", "label": "english", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "Zomato charged me but the order never came", "label": "english", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "my Jio sim stopped working after the update", "label": "english", "script": "latin", "domain": "telecom_recharge", "difficulty": "hard"}
+{"text": "my train from Lucknow to Varanasi is running three hours late", "label": "english", "script": "latin", "domain": "train_flight", "difficulty": "hard"}
+{"text": "call Ramesh uncle", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "hard"}
+{"text": "so basically i ordered a phone last week and the box came but there was no charger inside and now the seller says i have to raise a new request", "label": "english", "script": "latin", "domain": "shopping_returns", "difficulty": "hard"}
+{"text": "hi I wanted to ask about my electricity bill because it came almost double this month and I have not used anything extra so can someone please check", "label": "english", "script": "latin", "domain": "complaints_support", "difficulty": "hard"}
+{"text": "remind me too pay the rent on the fist", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "hard"}
+{"text": "Flipkart refund status", "label": "english", "script": "latin", "domain": "shopping_returns", "difficulty": "hard"}
+{"text": "need an Ola to Hitech City", "label": "english", "script": "latin", "domain": "rides_travel", "difficulty": "hard"}
+{"text": "set alarm 5 30 am", "label": "english", "script": "latin", "domain": "reminders_family", "difficulty": "hard"}
+{"text": "weather Chennai tomorrow", "label": "english", "script": "latin", "domain": "weather", "difficulty": "hard"}
+{"text": "how do I link my IRCTC account with Aadhaar", "label": "english", "script": "latin", "domain": "government_services", "difficulty": "hard"}
+{"text": "mere khaate mein kitne paise bache hain", "label": "hindi", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "Ramesh ko do hazaar rupaye bhej do", "label": "hindi", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "khana kab tak aayega bahut der ho gayi", "label": "hindi", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "mujhe aaj raat ke liye do thali mangwani hai", "label": "hindi", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "ghar se station tak gaadi bulaa do", "label": "hindi", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "yahan se hawai adde tak kitna kiraya lagega", "label": "hindi", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "kal subah dilli jaane wali gaadi kitne baje hai", "label": "hindi", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "meri jagah pakki hui ya abhi bhi pratiksha mein hai", "label": "hindi", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "mere phone mein baat karne ka samay khatam ho gaya", "label": "hindi", "script": "latin", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "sar mein bahut dard ho raha hai koi dawa batao", "label": "hindi", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "maa ki dawaiyan khatam ho gayi hain phir se mangwa do", "label": "hindi", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "jo kapde mangaye the wo chhote nikle wapas karne hain", "label": "hindi", "script": "latin", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "mera saaman ab tak kahan pahuncha", "label": "hindi", "script": "latin", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "aaj shaam ko baarish hogi kya", "label": "hindi", "script": "latin", "domain": "weather", "difficulty": "normal"}
+{"text": "aap kaise ho aaj mann thoda udaas hai", "label": "hindi", "script": "latin", "domain": "small_talk", "difficulty": "normal"}
+{"text": "pariksha ka parinaam kab aayega", "label": "hindi", "script": "latin", "domain": "education_exams", "difficulty": "normal"}
+{"text": "bete ki padhai ke liye achha school batao", "label": "hindi", "script": "latin", "domain": "education_exams", "difficulty": "normal"}
+{"text": "aadhaar mein pata badalna hai kaise hoga", "label": "hindi", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "rashan ki dukaan kab khulegi", "label": "hindi", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "rasoi ka nal tapak raha hai koi mistri bhejo", "label": "hindi", "script": "latin", "domain": "home_services", "difficulty": "normal"}
+{"text": "koi purana geet bajao Lata ji ka", "label": "hindi", "script": "latin", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "kal subah chhe baje mujhe uthaa dena", "label": "hindi", "script": "latin", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "aaj mandi mein pyaaz ka kya bhav chal raha hai", "label": "hindi", "script": "latin", "domain": "agriculture_mandi", "difficulty": "normal"}
+{"text": "mere gaon ke paas koi naukri mil sakti hai kya", "label": "hindi", "script": "latin", "domain": "jobs", "difficulty": "normal"}
+{"text": "meri shikayat ka kya hua teen din ho gaye", "label": "hindi", "script": "latin", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "मेरे खाते से पैसे दो बार कट गए", "label": "hindi", "script": "devanagari", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "बहन को पाँच सौ रुपये भेजने हैं", "label": "hindi", "script": "devanagari", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "खाना अभी तक क्यों नहीं आया", "label": "hindi", "script": "devanagari", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "आज रात के खाने में कुछ हल्का मँगवा दो", "label": "hindi", "script": "devanagari", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "मुझे बाज़ार तक जाने के लिए सवारी चाहिए", "label": "hindi", "script": "devanagari", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "चालक फ़ोन नहीं उठा रहा है", "label": "hindi", "script": "devanagari", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "परसों पटना के लिए कौन सी ट्रेन मिलेगी", "label": "hindi", "script": "devanagari", "domain": "train_flight", "difficulty": "normal"}
+{"text": "मेरी यात्रा रद्द करनी है पैसे वापस चाहिए", "label": "hindi", "script": "devanagari", "domain": "train_flight", "difficulty": "normal"}
+{"text": "मोबाइल में पैसे डलवाने हैं", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "बुखार तीन दिन से नहीं उतर रहा", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "पास में कोई दवा की दुकान खुली है क्या", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "जो जूते मँगाए थे वो टूटे हुए निकले", "label": "hindi", "script": "devanagari", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "मेरा सामान कब तक घर पहुँचेगा", "label": "hindi", "script": "devanagari", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "क्या आज लखनऊ में बारिश होगी", "label": "hindi", "script": "devanagari", "domain": "weather", "difficulty": "normal"}
+{"text": "नमस्ते आज आप कैसे हैं", "label": "hindi", "script": "devanagari", "domain": "small_talk", "difficulty": "normal"}
+{"text": "मुझे बहुत अकेलापन लग रहा है थोड़ी बात करो", "label": "hindi", "script": "devanagari", "domain": "small_talk", "difficulty": "normal"}
+{"text": "दसवीं की परीक्षा की तारीख कब आएगी", "label": "hindi", "script": "devanagari", "domain": "education_exams", "difficulty": "normal"}
+{"text": "गणित के सवाल समझने में मदद करो", "label": "hindi", "script": "devanagari", "domain": "education_exams", "difficulty": "normal"}
+{"text": "राशन की नई सूची में मेरा नाम है या नहीं", "label": "hindi", "script": "devanagari", "domain": "government_services", "difficulty": "normal"}
+{"text": "बिजली कब से गई हुई है कोई ठीक करने वाला भेजो", "label": "hindi", "script": "devanagari", "domain": "home_services", "difficulty": "normal"}
+{"text": "कोई पुराना भजन सुनाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "माँ को रात आठ बजे दवा देने की याद दिलाना", "label": "hindi", "script": "devanagari", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "आज सरसों का भाव क्या है मंडी में", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi", "difficulty": "normal"}
+{"text": "मुझे दिल्ली में चौकीदार की नौकरी चाहिए", "label": "hindi", "script": "devanagari", "domain": "jobs", "difficulty": "normal"}
+{"text": "मेरी शिकायत पर अब तक कोई कार्रवाई नहीं हुई", "label": "hindi", "script": "devanagari", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "haan", "label": "hindi", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "nahi chahiye", "label": "hindi", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "theek hai bhai", "label": "hindi", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "accha ruko", "label": "hindi", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "muje kal dili jana h", "label": "hindi", "script": "latin", "domain": "rides_travel", "difficulty": "hard"}
+{"text": "mra paisa wapis kro jaldi", "label": "hindi", "script": "latin", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "15 tareekh ko 2 baje doctor ke paas jaana hai", "label": "hindi", "script": "latin", "domain": "health_pharmacy", "difficulty": "hard"}
+{"text": "Paytm se bhaiya ko paanch sau bhej do", "label": "hindi", "script": "latin", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "dekho bhai maine pichhle hafte ek kurta mangaya tha lekin jo aaya wo kisi aur rang ka tha aur ab wapas bhi nahi le rahe ho kya raha hai ye sab", "label": "hindi", "script": "latin", "domain": "shopping_returns", "difficulty": "hard"}
+{"text": "kya aaj bank khula hai", "label": "hindi", "script": "latin", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "हाँ जी", "label": "hindi", "script": "devanagari", "domain": "small_talk", "difficulty": "hard"}
+{"text": "नहीं", "label": "hindi", "script": "devanagari", "domain": "small_talk", "difficulty": "hard"}
+{"text": "ठीक है", "label": "hindi", "script": "devanagari", "domain": "small_talk", "difficulty": "hard"}
+{"text": "कल पुलिस थाने जाना है", "label": "hindi", "script": "devanagari", "domain": "government_services", "difficulty": "hard"}
+{"text": "१० तारीख तक किराया देना है याद दिलाना", "label": "hindi", "script": "devanagari", "domain": "reminders_family", "difficulty": "hard"}
+{"text": "मेरा खता खाली क्यों दिख रहा है", "label": "hindi", "script": "devanagari", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "Amazon से मँगाया सामान अभी तक नहीं आया", "label": "hindi", "script": "mixed", "domain": "shopping_returns", "difficulty": "hard"}
+{"text": "Flipkart वाले पैसे कब लौटाएँगे", "label": "hindi", "script": "mixed", "domain": "shopping_returns", "difficulty": "hard"}
+{"text": "मैंने तीन बार कोशिश की पर हर बार पैसे कट जाते हैं और सामने वाले के पास पहुँचते ही नहीं समझ नहीं आ रहा क्या करूँ", "label": "hindi", "script": "devanagari", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "अस्पताल का रास्ता बताओ", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy", "difficulty": "hard"}
+{"text": "mera balance check karke batao", "label": "hinglish", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "UPI payment fail ho gaya par paise kat gaye", "label": "hinglish", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "is month ka credit card bill kitna aaya hai", "label": "hinglish", "script": "latin", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "delivery boy ko call karo wo location nahi dhundh pa raha", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "aaj dinner mein kuch spicy order karte hain", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "mera khana cold aaya hai refund chahiye", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "airport ke liye cab book kar do subah paanch baje", "label": "hinglish", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "driver ne ride cancel kar di ab kya karun", "label": "hinglish", "script": "latin", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "tatkal ticket ki booking kab open hoti hai", "label": "hinglish", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "flight delay ho gayi hai kya check karo", "label": "hinglish", "script": "latin", "domain": "train_flight", "difficulty": "normal"}
+{"text": "mere number pe koi accha data plan suggest karo", "label": "hinglish", "script": "latin", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "network bilkul nahi aa raha ghar mein", "label": "hinglish", "script": "latin", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "doctor ka appointment kal ke liye fix kar do", "label": "hinglish", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "ye medicine khaane ke baad leni hai ya pehle", "label": "hinglish", "script": "latin", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "jo jeans mangayi thi uska size galat hai exchange karna hai", "label": "hinglish", "script": "latin", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "kal ka weather kaisa rahega Pune mein", "label": "hinglish", "script": "latin", "domain": "weather", "difficulty": "normal"}
+{"text": "itni humidity hai ki bahar nikalna mushkil hai", "label": "hinglish", "script": "latin", "domain": "weather", "difficulty": "normal"}
+{"text": "bas bore ho raha tha socha tumse baat kar loon", "label": "hinglish", "script": "latin", "domain": "small_talk", "difficulty": "normal"}
+{"text": "tum mera mood thoda better kar sakte ho kya", "label": "hinglish", "script": "latin", "domain": "small_talk", "difficulty": "normal"}
+{"text": "exam ki preparation ke liye koi timetable bana do", "label": "hinglish", "script": "latin", "domain": "education_exams", "difficulty": "normal"}
+{"text": "online class ka link nahi khul raha", "label": "hinglish", "script": "latin", "domain": "education_exams", "difficulty": "normal"}
+{"text": "aadhaar update karne ke liye kaunse documents lagenge", "label": "hinglish", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "PAN card ka status kaise check karun", "label": "hinglish", "script": "latin", "domain": "government_services", "difficulty": "normal"}
+{"text": "geyser kharab ho gaya hai koi technician bhejo", "label": "hinglish", "script": "latin", "domain": "home_services", "difficulty": "normal"}
+{"text": "sunday ko ghar ki cleaning ke liye slot book karo", "label": "hinglish", "script": "latin", "domain": "home_services", "difficulty": "normal"}
+{"text": "koi romantic gaana play karo", "label": "hinglish", "script": "latin", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "is weekend kaunsi nayi web series dekhun", "label": "hinglish", "script": "latin", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "teen din se complaint pending hai koi response nahi", "label": "hinglish", "script": "latin", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "customer care wale baar baar call kaat dete hain", "label": "hinglish", "script": "latin", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "mummy ko kal subah birthday wish karna yaad dilana", "label": "hinglish", "script": "latin", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "aaj tomato ka rate kya chal raha hai mandi mein", "label": "hinglish", "script": "latin", "domain": "agriculture_mandi", "difficulty": "normal"}
+{"text": "koi part time job hai kya college ke saath kar sakun", "label": "hinglish", "script": "latin", "domain": "jobs", "difficulty": "normal"}
+{"text": "resume update karke HR ko bhejna hai", "label": "hinglish", "script": "latin", "domain": "jobs", "difficulty": "normal"}
+{"text": "मेरा पेमेंट पेंडिंग दिखा रहा है", "label": "hinglish", "script": "devanagari", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "डिलीवरी में इतनी देर क्यों हो रही है", "label": "hinglish", "script": "devanagari", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "कैब वाला लोकेशन पर नहीं आया", "label": "hinglish", "script": "devanagari", "domain": "rides_travel", "difficulty": "normal"}
+{"text": "मेरा रिचार्ज हुआ या नहीं चेक करो", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "ऑनलाइन रिफंड कब तक आएगा", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "कल का मौसम अपडेट बताओ", "label": "hinglish", "script": "devanagari", "domain": "weather", "difficulty": "normal"}
+{"text": "कोई अच्छा सा प्लेलिस्ट लगा दो", "label": "hinglish", "script": "devanagari", "domain": "music_entertainment", "difficulty": "normal"}
+{"text": "बिजली वाले की कंप्लेंट दर्ज करनी है", "label": "hinglish", "script": "devanagari", "domain": "complaints_support", "difficulty": "normal"}
+{"text": "नौकरी के लिए इंटरव्यू की तैयारी कैसे करूँ", "label": "hinglish", "script": "devanagari", "domain": "jobs", "difficulty": "normal"}
+{"text": "पिछले हफ्ते का refund अभी तक नहीं आया", "label": "hinglish", "script": "mixed", "domain": "shopping_returns", "difficulty": "normal"}
+{"text": "UPI से पैसे भेजे पर transaction failed दिखा रहा है", "label": "hinglish", "script": "mixed", "domain": "banking_upi", "difficulty": "normal"}
+{"text": "खाना deliver होने में और कितना time लगेगा", "label": "hinglish", "script": "mixed", "domain": "food_delivery", "difficulty": "normal"}
+{"text": "मेरी flight का status बताओ", "label": "hinglish", "script": "mixed", "domain": "train_flight", "difficulty": "normal"}
+{"text": "इस plan में कितना data मिलता है", "label": "hinglish", "script": "mixed", "domain": "telecom_recharge", "difficulty": "normal"}
+{"text": "doctor ने जो tablets लिखी थीं वो order कर दो", "label": "hinglish", "script": "mixed", "domain": "health_pharmacy", "difficulty": "normal"}
+{"text": "exam का admit card कहाँ से download करें", "label": "hinglish", "script": "mixed", "domain": "education_exams", "difficulty": "normal"}
+{"text": "कल सुबह की meeting के लिए reminder लगा दो", "label": "hinglish", "script": "mixed", "domain": "reminders_family", "difficulty": "normal"}
+{"text": "ok bhai", "label": "hinglish", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "thanks yaar", "label": "hinglish", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "haan done hai", "label": "hinglish", "script": "latin", "domain": "small_talk", "difficulty": "hard"}
+{"text": "mera oder kab ayega bhai late hogya", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "paymnt hua ki nhi chek kro", "label": "hinglish", "script": "latin", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "khana late hai", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "mujhe help chahiye", "label": "hinglish", "script": "latin", "domain": "complaints_support", "difficulty": "hard"}
+{"text": "25 tareekh ko 3 baje ka slot book karo", "label": "hinglish", "script": "latin", "domain": "home_services", "difficulty": "hard"}
+{"text": "Zomato pe coupon apply nahi ho raha", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "Airtel ka recharge 299 wala karwa do", "label": "hinglish", "script": "latin", "domain": "telecom_recharge", "difficulty": "hard"}
+{"text": "yaar maine kal raat ek phone order kiya tha aur aaj message aaya ki cancel ho gaya bina kisi reason ke ab main kya karun koi bata bhi nahi raha", "label": "hinglish", "script": "latin", "domain": "shopping_returns", "difficulty": "hard"}
+{"text": "Swiggy Instamart se doodh aur bread mangwa do", "label": "hinglish", "script": "latin", "domain": "food_delivery", "difficulty": "hard"}
+{"text": "ओके भाई", "label": "hinglish", "script": "devanagari", "domain": "small_talk", "difficulty": "hard"}
+{"text": "थैंक यू जी", "label": "hinglish", "script": "devanagari", "domain": "small_talk", "difficulty": "hard"}
+{"text": "मेरा पासवर्ड रीसेट नहीं हो रहा", "label": "hinglish", "script": "devanagari", "domain": "complaints_support", "difficulty": "hard"}
+{"text": "२ बजे के बाद कॉल करना", "label": "hinglish", "script": "devanagari", "domain": "reminders_family", "difficulty": "hard"}
+{"text": "भाई मैंने तीन बार अकाउंट में लॉगिन करने की कोशिश की पर हर बार एरर आ रहा है कोई तो बताओ क्या करना है", "label": "hinglish", "script": "devanagari", "domain": "complaints_support", "difficulty": "hard"}
+{"text": "sorry यार", "label": "hinglish", "script": "mixed", "domain": "small_talk", "difficulty": "hard"}
+{"text": "Paytm wallet में paisa नहीं दिख रहा", "label": "hinglish", "script": "mixed", "domain": "banking_upi", "difficulty": "hard"}
+{"text": "मैं 5 मिनट late हो जाऊँगा", "label": "hinglish", "script": "mixed", "domain": "rides_travel", "difficulty": "hard"}

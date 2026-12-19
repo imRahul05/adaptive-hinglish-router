@@ -1,0 +1,321 @@
+{
+  "n_test": 210,
+  "tau": 0.8,
+  "systems": {
+    "baseline_script_rule": {
+      "accuracy": 0.5,
+      "macro_f1": 0.3941,
+      "per_class": {
+        "english": {
+          "precision": 0.4516,
+          "recall": 1.0,
+          "f1": 0.6222,
+          "support": 70
+        },
+        "hindi": {
+          "precision": 0.6364,
+          "recall": 0.5,
+          "f1": 0.56,
+          "support": 70
+        },
+        "hinglish": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 70
+        }
+      },
+      "confusion": {
+        "english": {
+          "english": 70,
+          "hindi": 0,
+          "hinglish": 0
+        },
+        "hindi": {
+          "english": 35,
+          "hindi": 35,
+          "hinglish": 0
+        },
+        "hinglish": {
+          "english": 50,
+          "hindi": 20,
+          "hinglish": 0
+        }
+      },
+      "slices": {
+        "difficulty": {
+          "normal": {
+            "n": 150,
+            "accuracy": 0.5
+          },
+          "hard": {
+            "n": 60,
+            "accuracy": 0.5
+          }
+        },
+        "script": {
+          "latin": {
+            "n": 150,
+            "accuracy": 0.4667
+          },
+          "devanagari": {
+            "n": 47,
+            "accuracy": 0.7021
+          },
+          "mixed": {
+            "n": 13,
+            "accuracy": 0.1538
+          }
+        }
+      }
+    },
+    "baseline_keyword_rule": {
+      "accuracy": 0.6905,
+      "macro_f1": 0.6798,
+      "per_class": {
+        "english": {
+          "precision": 1.0,
+          "recall": 0.4429,
+          "f1": 0.6139,
+          "support": 70
+        },
+        "hindi": {
+          "precision": 0.7391,
+          "recall": 0.9714,
+          "f1": 0.8395,
+          "support": 70
+        },
+        "hinglish": {
+          "precision": 0.5287,
+          "recall": 0.6571,
+          "f1": 0.586,
+          "support": 70
+        }
+      },
+      "confusion": {
+        "english": {
+          "english": 31,
+          "hindi": 0,
+          "hinglish": 39
+        },
+        "hindi": {
+          "english": 0,
+          "hindi": 68,
+          "hinglish": 2
+        },
+        "hinglish": {
+          "english": 0,
+          "hindi": 24,
+          "hinglish": 46
+        }
+      },
+      "slices": {
+        "difficulty": {
+          "normal": {
+            "n": 150,
+            "accuracy": 0.7
+          },
+          "hard": {
+            "n": 60,
+            "accuracy": 0.6667
+          }
+        },
+        "script": {
+          "latin": {
+            "n": 150,
+            "accuracy": 0.6733
+          },
+          "devanagari": {
+            "n": 47,
+            "accuracy": 0.7021
+          },
+          "mixed": {
+            "n": 13,
+            "accuracy": 0.8462
+          }
+        }
+      }
+    },
+    "router": {
+      "accuracy": 0.9429,
+      "macro_f1": 0.9427,
+      "per_class": {
+        "english": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 70
+        },
+        "hindi": {
+          "precision": 0.8718,
+          "recall": 0.9714,
+          "f1": 0.9189,
+          "support": 70
+        },
+        "hinglish": {
+          "precision": 0.9677,
+          "recall": 0.8571,
+          "f1": 0.9091,
+          "support": 70
+        }
+      },
+      "confusion": {
+        "english": {
+          "english": 70,
+          "hindi": 0,
+          "hinglish": 0
+        },
+        "hindi": {
+          "english": 0,
+          "hindi": 68,
+          "hinglish": 2
+        },
+        "hinglish": {
+          "english": 0,
+          "hindi": 10,
+          "hinglish": 60
+        }
+      },
+      "slices": {
+        "difficulty": {
+          "normal": {
+            "n": 150,
+            "accuracy": 0.9667
+          },
+          "hard": {
+            "n": 60,
+            "accuracy": 0.8833
+          }
+        },
+        "script": {
+          "latin": {
+            "n": 150,
+            "accuracy": 0.9667
+          },
+          "devanagari": {
+            "n": 47,
+            "accuracy": 0.8723
+          },
+          "mixed": {
+            "n": 13,
+            "accuracy": 0.9231
+          }
+        }
+      }
+    }
+  },
+  "escalation": {
+    "tau": 0.8,
+    "escalation_rate": 0.0905,
+    "accuracy_on_confident": 0.9738,
+    "router_errors": 12,
+    "errors_escalated": 7,
+    "errors_sent_to_fast_path": 5
+  },
+  "threshold_sweep_report_only": [
+    {
+      "tau": 0.5,
+      "escalation_rate": 0.0,
+      "accuracy_on_confident": 0.9429
+    },
+    {
+      "tau": 0.6,
+      "escalation_rate": 0.019,
+      "accuracy_on_confident": 0.9515
+    },
+    {
+      "tau": 0.7,
+      "escalation_rate": 0.0381,
+      "accuracy_on_confident": 0.9554
+    },
+    {
+      "tau": 0.8,
+      "escalation_rate": 0.0905,
+      "accuracy_on_confident": 0.9738
+    },
+    {
+      "tau": 0.9,
+      "escalation_rate": 0.119,
+      "accuracy_on_confident": 0.973
+    },
+    {
+      "tau": 0.95,
+      "escalation_rate": 0.1952,
+      "accuracy_on_confident": 0.9822
+    }
+  ],
+  "router_errors_examples": [
+    {
+      "text": "khana kab tak aayega bahut der ho gayi",
+      "gold": "hindi",
+      "pred": "hinglish",
+      "confidence": 0.6445
+    },
+    {
+      "text": "Flipkart वाले पैसे कब लौटाएँगे",
+      "gold": "hindi",
+      "pred": "hinglish",
+      "confidence": 0.9409
+    },
+    {
+      "text": "network bilkul nahi aa raha ghar mein",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.7469
+    },
+    {
+      "text": "डिलीवरी में इतनी देर क्यों हो रही है",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.9329
+    },
+    {
+      "text": "कल का मौसम अपडेट बताओ",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.5369
+    },
+    {
+      "text": "नौकरी के लिए इंटरव्यू की तैयारी कैसे करूँ",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.9918
+    },
+    {
+      "text": "haan done hai",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.9887
+    },
+    {
+      "text": "paymnt hua ki nhi chek kro",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.7231
+    },
+    {
+      "text": "Swiggy Instamart se doodh aur bread mangwa do",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.7279
+    },
+    {
+      "text": "ओके भाई",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.9994
+    },
+    {
+      "text": "थैंक यू जी",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.5345
+    },
+    {
+      "text": "भाई मैंने तीन बार अकाउंट में लॉगिन करने की कोशिश की पर हर बार एरर आ रहा है कोई तो बताओ क्या करना है",
+      "gold": "hinglish",
+      "pred": "hindi",
+      "confidence": 0.756
+    }
+  ]
+}

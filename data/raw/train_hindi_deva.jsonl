@@ -1,0 +1,240 @@
+{"text": "खाते में कितने पैसे हैं", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "पैसे भेजने हैं", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "पिछला लेनदेन दिखाओ", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "मेरे खाते से पाँच सौ रुपये कट गए पर सामान नहीं मिला", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "माँ को दो हज़ार रुपये भेज दो", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "इस महीने कितना खर्च हुआ है बताओ", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "मेरा बैंक खाता किस शाखा में है", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "कल जो पैसे भेजे थे वो अभी तक पहुँचे नहीं", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "ब्याज की दर आजकल कितनी चल रही है", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "पेटीएम से भाई को तीन सौ रुपये भेजने हैं", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "खाते का गुप्त अंक भूल गया हूँ अब क्या करूँ", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "पिछले हफ़्ते किराने वाले को जो पैसे भेजे थे वो दो बार कट गए हैं उनमें से एक वापस चाहिए", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "मुझे जानना है कि मेरे बचत खाते में हर महीने कितना ब्याज जुड़ता है और वो कब आता है", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "पापा के खाते में हर महीने जो सरकारी भत्ता आता है वो इस बार अभी तक नहीं आया क्या हुआ", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "बैंक जाकर खाता बंद करवाना पड़ेगा क्या", "label": "hindi", "script": "devanagari", "domain": "banking_upi"}
+{"text": "भूख लगी है", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "खाना कब आएगा", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "दो समोसे मँगवा दो", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "आज रात के लिए दाल मखनी और चार रोटियाँ मँगवानी हैं", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "पास में कोई अच्छी बिरयानी की दुकान बताओ", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "खाना बहुत ठंडा आया है पैसे वापस करो", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "ज़ोमैटो पर मेरा खाना कहाँ तक पहुँचा", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "कुछ हल्का खाने का मन है क्या मँगवाऊँ", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "मेरे खाने में मिर्च बिल्कुल कम डालने को बोलना", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "रसगुल्ले का डिब्बा नहीं आया बाकी सब आ गया", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "शाकाहारी थाली कितने की पड़ेगी", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "पिछली बार जो पनीर टिक्का मँगवाया था वही दोबारा मँगवा दो और साथ में एक मीठी लस्सी भी जोड़ देना", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "खाना पहुँचाने वाला भैया एक घंटे से गली में घूम रहा है उसे रास्ता समझा दो", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "घर पर आज मेहमान आ रहे हैं आठ लोगों के लिए खाना मँगवाना है कुछ अच्छा सुझाओ", "label": "hindi", "script": "devanagari", "domain": "food_delivery"}
+{"text": "रिक्शा बुलाओ", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "गाड़ी कितनी देर में आएगी", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "हवाई अड्डे चलना है", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "यहाँ से पुराने शहर तक का किराया कितना होगा", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "मुझे अभी बस अड्डे तक जाना है", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "चालक बहुत तेज़ गाड़ी चला रहा है", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "कल सुबह छह बजे के लिए एक गाड़ी तय कर दो", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "रास्ते में बहुत भीड़ है कोई दूसरा रास्ता बताओ", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "मनाली घूमने जाने में कितना खर्च आएगा", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "मेरा सामान गाड़ी में ही छूट गया", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "यहाँ से जयपुर कितने घंटे का रास्ता है", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "हम चार लोग हैं और बहुत सारा सामान है तो कोई बड़ी गाड़ी भेजना जो स्टेशन तक ले जाए", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "चालक ने तय किराये से दो सौ रुपये ज़्यादा ले लिए उसकी शिकायत करनी है", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "अगले महीने परिवार के साथ ऋषिकेश जाने का सोच रहे हैं रुकने के लिए कोई सस्ती धर्मशाला बताओ", "label": "hindi", "script": "devanagari", "domain": "rides_travel"}
+{"text": "टिकट दिखाओ", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "राजधानी कितनी देर से चल रही है", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "उड़ान का समय बताओ", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "परसों दिल्ली से पटना की ट्रेन में जगह है क्या", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "मेरी यात्रा रद्द करनी है पैसे कितने कटेंगे", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "शताब्दी कितने बजे छूटती है", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "मुंबई की उड़ान का किराया आज कितना चल रहा है", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "मेरी प्रतीक्षा सूची वाली जगह पक्की हुई या नहीं", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "कल रात वाली गाड़ी में दो लोगों की जगह चाहिए", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "तत्काल में टिकट कब से खुलता है", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "हवाई जहाज़ में कितना सामान ले जा सकते हैं", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "छुट्टियों में बच्चों के साथ गोवा जाना है तो दिसंबर के आख़िरी हफ़्ते की सबसे सस्ती उड़ान ढूँढ दो", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "मेरी माँ बुज़ुर्ग हैं उनके लिए नीचे वाली जगह चाहिए क्या इसका कोई विकल्प मिलता है", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "आईआरसीटीसी पर पैसे कट गए लेकिन यात्रा की पुष्टि नहीं आई अब पैसे कब तक लौटेंगे", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "ट्रेन छूट गई अब क्या करूँ", "label": "hindi", "script": "devanagari", "domain": "train_flight_booking"}
+{"text": "फ़ोन में पैसे डालो", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "बात नहीं हो रही", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "आवाज़ कट रही है", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "मेरे मोबाइल पर हर दिन कितनी बात कर सकते हैं", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "घर के अंदर बिल्कुल भी संकेत नहीं आ रहे", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "सबसे सस्ता महीने भर वाला विकल्प कौन सा है", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "मेरे पैसे अपने आप कट रहे हैं बिना बताए", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "पापा के फ़ोन में सौ रुपये डलवा दो", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "बार बार अनचाहे संदेश आ रहे हैं इन्हें रोको", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "दूसरे शहर जाने पर भी यही सेवा चलेगी क्या", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "विदेश में बात करने का कितना लगेगा", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "पिछले तीन दिन से शाम होते ही आवाज़ अटकने लगती है और बात बीच में ही कट जाती है इसे जल्दी ठीक करो", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "मैंने गलती से किसी और के मोबाइल में पैसे डाल दिए हैं क्या वो वापस मिल सकते हैं", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "हर महीने इतने पैसे कट जाते हैं फिर भी बात ठीक से नहीं होती मुझे सेवा बदलनी है", "label": "hindi", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "सिर में दर्द है", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "बुखार की दवा चाहिए", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "डॉक्टर से मिलना है", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "बच्चे को रात से खाँसी और हल्का बुखार है क्या करें", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "पास में कोई दवा की दुकान खुली है क्या", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "मधुमेह की दवाइयाँ खत्म हो गई हैं दोबारा मँगवानी हैं", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "पेट में जलन हो रही है खाना खाने के बाद", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "कल सुबह के लिए बच्चों वाले डॉक्टर का समय चाहिए", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "दादी का रक्तचाप बहुत ऊपर नीचे हो रहा है", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "रोज़ कितना पानी पीना चाहिए", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "पिछले एक हफ़्ते से नींद नहीं आ रही और दिन भर थकान रहती है किसी अच्छे वैद्य से बात करवा दो", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "माँ के घुटनों में बहुत दर्द रहता है उनके लिए कोई हल्का व्यायाम या घरेलू उपाय बताओ", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "दवा वाले ने गलत गोलियाँ भेज दी हैं पर्चे पर कुछ और लिखा था इसे बदलवाना है", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "खून की जाँच के लिए कहीं घर से नमूना ले जाते हैं क्या", "label": "hindi", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "जूते वापस करने हैं", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "मेरा सामान कहाँ है", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "सस्ती साड़ियाँ दिखाओ", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "जो कुर्ता मँगवाया था उसका नाप छोटा निकला", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "मेरे सामान के पैसे कब तक वापस आएँगे", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "बच्चों के लिए सर्दियों वाले कपड़े दिखाओ", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "टूटा हुआ बर्तन आया है बदलकर दूसरा भेजो", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "दिवाली के लिए दीये और रंगोली के रंग चाहिए", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "घड़ी का रंग तस्वीर से अलग है", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "यह सामान कितने दिनों में घर पहुँचेगा", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "मैंने दो हफ़्ते पहले एक कंबल मँगवाया था जो आज तक नहीं आया और कोई जवाब भी नहीं दे रहा", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "शादी में पहनने के लिए कोई अच्छा लहंगा दिखाओ जो पाँच हज़ार से कम का हो और जल्दी आ जाए", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "वापसी का सामान लेने वाला आदमी आया ही नहीं जबकि मैं पूरे दिन घर पर इंतज़ार करता रहा", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "पुराने बर्तनों के बदले नए मिल सकते हैं क्या", "label": "hindi", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "आज बारिश होगी क्या", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "बाहर कितनी ठंड है", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "कल का मौसम", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "इस हफ़्ते लखनऊ में धूप निकलेगी या नहीं", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "आज छाता लेकर जाऊँ या नहीं", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "अभी बाहर तापमान कितना है", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "सुबह कोहरा कितना घना रहेगा", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "शाम को आँधी आने की कोई संभावना है क्या", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "पहाड़ों पर बर्फ़ कब गिरनी शुरू होगी", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "कल हम शिमला घूमने जा रहे हैं वहाँ अगले तीन दिन मौसम कैसा रहेगा और कितने गरम कपड़े रखें", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "खेत में गेहूँ की कटाई करनी है तो बताओ अगले चार पाँच दिन में बारिश तो नहीं होगी", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "इस बार गर्मी इतनी ज़्यादा क्यों पड़ रही है और लू कब तक चलेगी", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "रात में पारा कितना गिरेगा", "label": "hindi", "script": "devanagari", "domain": "weather"}
+{"text": "कैसे हो", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "तुम्हारा नाम क्या है", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "शुभ रात्रि", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "बहुत बढ़िया", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "आज मेरा मन बहुत उदास है कुछ अच्छा सुनाओ", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "तुम कौन सी भाषा में बात कर सकते हो", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "कोई मज़ेदार चुटकुला सुनाओ", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "आज तुम्हारा दिन कैसा रहा", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "मुझे कोई अच्छी किताब सुझाओ पढ़ने के लिए", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "तुम्हें खाने में क्या पसंद है", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "मैं बहुत दिनों से अकेला महसूस कर रहा हूँ थोड़ी देर मुझसे बातें करो और कुछ अच्छी बातें बताओ", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "सुबह जल्दी उठने की आदत डालनी है पर रोज़ आँख ही नहीं खुलती कोई तरीका बताओ", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "धन्यवाद तुमने आज बहुत मदद की", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "तुम्हें हँसना आता है क्या", "label": "hindi", "script": "devanagari", "domain": "small_talk"}
+{"text": "परीक्षा कब है", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "नतीजे आ गए क्या", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "गणित समझाओ", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "दसवीं की परीक्षा का नतीजा कब आएगा", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "बेटी के स्कूल में दाखिला कैसे होगा", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "प्रकाश संश्लेषण आसान भाषा में समझाओ", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "हिंदी व्याकरण में संधि क्या होती है", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "कल के लिए इतिहास के महत्वपूर्ण प्रश्न बताओ", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "विश्वविद्यालय में प्रवेश की आख़िरी तारीख क्या है", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "मुझे अंग्रेज़ी बोलना सीखना है कहाँ से शुरू करूँ", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "बारहवीं के बाद विज्ञान लेकर आगे क्या क्या पढ़ाई कर सकते हैं और कौन सी नौकरियाँ मिलती हैं", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "बेटे का पढ़ाई में मन नहीं लगता और अंक भी कम आ रहे हैं उसे कैसे समझाऊँ", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "सरकारी शिक्षक बनने के लिए कौन सी परीक्षा देनी पड़ती है और उसकी तैयारी कैसे करें", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "छात्रवृत्ति के लिए आवेदन कहाँ करें", "label": "hindi", "script": "devanagari", "domain": "education_exams"}
+{"text": "आधार में पता बदलना है", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "जन्म प्रमाण पत्र चाहिए", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "मतदाता सूची में नाम है क्या", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "आधार में मेरा नाम गलत छप गया है कैसे सुधारें", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "सस्ते अनाज वाली दुकान से इस महीने गेहूँ नहीं मिला", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "आय प्रमाण पत्र बनवाने में कितने दिन लगते हैं", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "बुज़ुर्गों के लिए सरकार की कौन सी योजनाएँ हैं", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "ज़मीन की खतौनी कहाँ से निकलवाऊँ", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "किसान सम्मान निधि की किस्त कब आएगी", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "घर बनाने के लिए सरकारी सहायता कैसे मिलेगी", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "विवाह का पंजीकरण कैसे करवाते हैं", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "मेरे पिताजी के आधार में जन्म की तारीख गलत है और इसकी वजह से उनका भत्ता रुका हुआ है क्या करें", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "हमारा परिवार अभी नए गाँव में आया है यहाँ सरकारी अनाज पाने के लिए नाम कैसे जुड़वाना होगा", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "पुलिस में शिकायत दर्ज करवानी है पर थाने वाले सुन नहीं रहे", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "जाति प्रमाण पत्र के लिए कौन कौन से कागज़ लगेंगे", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "वृद्धावस्था भत्ते के लिए आवेदन कैसे करें", "label": "hindi", "script": "devanagari", "domain": "government_services"}
+{"text": "नल टपक रहा है", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "बिजली चली गई", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "घर की सफ़ाई करवानी है", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "रसोई का नल ठीक करने के लिए कोई मिस्त्री भेजो", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "पंखा बहुत आवाज़ कर रहा है उसे देखना है", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "कल सुबह दीवारों की पुताई के लिए कारीगर चाहिए", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "पानी की टंकी साफ़ करवाने में कितना लगेगा", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "दीमक लग गई है अलमारी में क्या करें", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "बढ़ई को बुलाओ दरवाज़ा ठीक से बंद नहीं हो रहा", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "घर में बहुत मच्छर हो गए हैं", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "पिछले हफ़्ते जो बिजली वाला आया था उसने काम अधूरा छोड़ दिया और अब फ़ोन भी नहीं उठा रहा", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "दिवाली से पहले पूरे घर की रंगाई पुताई करवानी है तीन कमरों का कुल कितना खर्चा आएगा", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "नहाने वाले कमरे में पानी भर जाता है नाली बंद लगती है किसी को जल्दी भेजो", "label": "hindi", "script": "devanagari", "domain": "home_services"}
+{"text": "कोई गाना बजाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "भजन सुनाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "आवाज़ धीमी करो", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "किशोर कुमार के पुराने गाने चलाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "बच्चों के लिए कोई अच्छी कहानी सुनाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "आज रात टीवी पर क्या आ रहा है", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "कोई शांत सा संगीत लगा दो सोने से पहले", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "अगला गाना लगाओ यह अच्छा नहीं लग रहा", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "लता मंगेशकर का कोई दर्द भरा गीत सुनाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "रामायण का अगला भाग कब आएगा", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "शाम को परिवार के साथ बैठकर देखने लायक कोई हल्की फुल्की हास्य वाली चीज़ बताओ जिसमें कोई गलत दृश्य न हो", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "मेरी शादी की सालगिरह है तो कुछ अच्छे प्यार वाले पुराने गीतों की सूची बना दो", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "कबड्डी का खेल आज किस समय शुरू होगा", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "मुकेश के गाने", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "कुछ दिल को छू लेने वाली ग़ज़लें सुनाओ", "label": "hindi", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "शिकायत दर्ज करो", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "कोई जवाब नहीं दे रहा", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "बहुत बुरी सेवा है", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "मेरी शिकायत पर अब तक कोई कार्यवाही नहीं हुई", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "तीन बार बताने के बाद भी समस्या वैसी की वैसी है", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "किसी बड़े अधिकारी से बात करवाओ", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "मुझे मेरे पैसे वापस चाहिए अभी के अभी", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "आपके आदमी ने बहुत बदतमीज़ी से बात की", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "मेरी पिछली शिकायत की स्थिति क्या है", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "हर बार बस कल हो जाएगा बोल देते हो", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "पिछले दस दिनों से रोज़ फ़ोन कर रहा हूँ पर हर बार नया आदमी उठाता है और कोई हल नहीं निकलता", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "आपकी सेवा से मैं बिल्कुल खुश नहीं हूँ और अगर कल तक ठीक नहीं हुआ तो उपभोक्ता अदालत जाऊँगा", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "जिस दिन सामान आना था उस दिन किसी ने बताया भी नहीं कि देर होगी मेरा पूरा दिन बर्बाद हो गया", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "मामला बंद क्यों कर दिया", "label": "hindi", "script": "devanagari", "domain": "complaints_support"}
+{"text": "सुबह सात बजे जगा देना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "माँ को याद दिलाना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "दवा का समय याद रखना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "शाम को पापा को दवा देने की याद दिलाना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "कल दीदी का जन्मदिन है मुझे सुबह बताना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "हर रविवार को नानी से बात करने की याद दिलाओ", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "बच्चों को स्कूल से लाना है तीन बजे याद दिलाना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "भाई की शादी की सालगिरह कब है", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "महीने की पाँच तारीख को किराया देने की याद दिलाना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "मुन्नी के लिए जन्मदिन का तोहफ़ा क्या लूँ", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "अगले शुक्रवार को मामा जी के घर पूजा है उससे एक दिन पहले मुझे मिठाई लेने की याद दिला देना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "पत्नी का जन्मदिन परसों है कोई अच्छा सा तोहफ़ा सुझाओ और रात को खाने की जगह भी बताओ", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "हर रोज़ रात नौ बजे दादाजी को आँखों की दवा डालने की याद दिलाते रहना", "label": "hindi", "script": "devanagari", "domain": "reminders_family"}
+{"text": "प्याज़ का भाव क्या है", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "आज मंडी भाव", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "बीज कहाँ मिलेंगे", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "इंदौर मंडी में आज चना किस भाव बिका", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "गेहूँ की बुवाई का सही समय कौन सा है", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "टमाटर की फ़सल में कीड़े लग गए हैं क्या डालें", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "धान के लिए कौन सी खाद सबसे अच्छी रहेगी", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "सरसों का सरकारी समर्थन मूल्य कितना है", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "खेत की मिट्टी की जाँच कहाँ होती है", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "कल आलू बेचने ले जाऊँ या रुकूँ", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "इस साल बारिश कम हुई है तो कम पानी में होने वाली कौन सी फ़सल बोना ठीक रहेगा मेरे पास पाँच बीघा ज़मीन है", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "पिछले हफ़्ते से कपास के भाव लगातार गिर रहे हैं क्या अभी बेच देना चाहिए या इंतज़ार करूँ", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "गाय दूध कम दे रही है उसके चारे में क्या बदलाव करें जिससे दूध बढ़ जाए", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "मंडी तक अनाज ले जाने का भाड़ा कितना लगेगा", "label": "hindi", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "नौकरी चाहिए", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "कोई काम मिलेगा क्या", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "वेतन कब आएगा", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "दिल्ली में गाड़ी चलाने वाले की नौकरी कहाँ मिलेगी", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "सरकारी नौकरी की नई भर्तियाँ कब निकलेंगी", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "बैंक में नौकरी के लिए क्या पढ़ना पड़ता है", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "घर बैठे कोई काम मिल सकता है क्या", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "नौकरी के लिए अपना परिचय पत्र कैसे लिखूँ", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "पुणे में रसोइए की जगह खाली है क्या", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "साक्षात्कार में कौन से सवाल पूछे जाते हैं", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "मैंने बारहवीं तक पढ़ाई की है और मुझे सिलाई का काम आता है मेरे लायक कोई अच्छी नौकरी बताओ", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "तीन महीने से मालिक ने तनख़्वाह नहीं दी है इसकी शिकायत कहाँ करूँ और क्या कानूनी रास्ता है", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "अपने गाँव के पास ही कोई काम चाहिए क्योंकि घर पर बूढ़े माँ बाप अकेले हैं", "label": "hindi", "script": "devanagari", "domain": "jobs"}
+{"text": "नई नौकरी में पहले दिन क्या पहनकर जाऊँ", "label": "hindi", "script": "devanagari", "domain": "jobs"}

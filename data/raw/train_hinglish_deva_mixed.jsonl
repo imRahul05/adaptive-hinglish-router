@@ -1,0 +1,170 @@
+{"text": "मेरा यूपीआई पेमेंट फेल हो गया लेकिन पैसे कट गए", "label": "hinglish", "script": "devanagari", "domain": "banking_upi"}
+{"text": "अकाउंट बैलेंस चेक करना है", "label": "hinglish", "script": "devanagari", "domain": "banking_upi"}
+{"text": "नेट बैंकिंग का पासवर्ड रीसेट कैसे करूं?", "label": "hinglish", "script": "devanagari", "domain": "banking_upi"}
+{"text": "क्रेडिट कार्ड का बिल कब तक भरना है", "label": "hinglish", "script": "devanagari", "domain": "banking_upi"}
+{"text": "मुझे अपने सेविंग्स अकाउंट की स्टेटमेंट चाहिए पिछले तीन महीने की, ईमेल पर भेज दो प्लीज़", "label": "hinglish", "script": "devanagari", "domain": "banking_upi"}
+{"text": "केवाईसी अपडेट", "label": "hinglish", "script": "devanagari", "domain": "banking_upi"}
+{"text": "मेरा ऑर्डर अभी तक डिलीवर नहीं हुआ", "label": "hinglish", "script": "devanagari", "domain": "food_delivery"}
+{"text": "खाना ठंडा आया है रिफंड चाहिए", "label": "hinglish", "script": "devanagari", "domain": "food_delivery"}
+{"text": "डिलीवरी बॉय का नंबर दिखा दो", "label": "hinglish", "script": "devanagari", "domain": "food_delivery"}
+{"text": "आज रात के लिए कुछ स्पाइसी रेकमेंड करो पर ज़्यादा ऑयली नहीं होना चाहिए क्योंकि पेट ठीक नहीं है", "label": "hinglish", "script": "devanagari", "domain": "food_delivery"}
+{"text": "पिज़्ज़ा में एक्स्ट्रा चीज़ ऐड कर दो", "label": "hinglish", "script": "devanagari", "domain": "food_delivery"}
+{"text": "कूपन अप्लाई नहीं हो रहा", "label": "hinglish", "script": "devanagari", "domain": "food_delivery"}
+{"text": "एयरपोर्ट के लिए कैब बुक कर दो", "label": "hinglish", "script": "devanagari", "domain": "rides_travel"}
+{"text": "ड्राइवर लोकेशन पर नहीं आ रहा, राइड कैंसल करनी है।", "label": "hinglish", "script": "devanagari", "domain": "rides_travel"}
+{"text": "ऑटो का फेयर इतना ज़्यादा क्यों दिखा रहा है, कल इसी रूट का सिर्फ अस्सी रुपये था", "label": "hinglish", "script": "devanagari", "domain": "rides_travel"}
+{"text": "शेयरिंग राइड मिलेगी क्या?", "label": "hinglish", "script": "devanagari", "domain": "rides_travel"}
+{"text": "कल सुबह छह बजे के लिए एक सेडान शेड्यूल कर दो, सामान थोड़ा ज़्यादा है तो बड़ी गाड़ी चाहिए", "label": "hinglish", "script": "devanagari", "domain": "rides_travel"}
+{"text": "मेरी टिकट का पीएनआर स्टेटस बताओ", "label": "hinglish", "script": "devanagari", "domain": "train_flight"}
+{"text": "वेटिंग लिस्ट कन्फर्म होगी?", "label": "hinglish", "script": "devanagari", "domain": "train_flight"}
+{"text": "फ्लाइट डिले हो गई है क्या?", "label": "hinglish", "script": "devanagari", "domain": "train_flight"}
+{"text": "तत्काल में सीट अवेलेबल है या नहीं", "label": "hinglish", "script": "devanagari", "domain": "train_flight"}
+{"text": "मुंबई से दिल्ली की सबसे सस्ती फ्लाइट कौन सी है अगले वीकेंड पर, विंडो सीट वाली", "label": "hinglish", "script": "devanagari", "domain": "train_flight"}
+{"text": "रिचार्ज करवा दो", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "डेटा पैक खत्म", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "नेटवर्क बहुत वीक है घर पर, कॉल बीच में ड्रॉप हो जाती है और वीडियो भी नहीं चलता", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "कौन सा प्लान बेस्ट रहेगा महीने भर के लिए?", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "मेरे नंबर पर गलत चार्ज लगा है, कस्टमर केयर से बात करवाओ।", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "सिम पोर्ट करनी है दूसरे ऑपरेटर में", "label": "hinglish", "script": "devanagari", "domain": "telecom_recharge"}
+{"text": "दवाई की होम डिलीवरी हो जाएगी?", "label": "hinglish", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "डॉक्टर का अपॉइंटमेंट बुक करना है", "label": "hinglish", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "ब्लड टेस्ट की रिपोर्ट कब आएगी", "label": "hinglish", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "पैरासिटामोल स्टॉक में है क्या", "label": "hinglish", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "मम्मी के लिए शुगर की दवाई हर महीने ऑटोमैटिक रीऑर्डर हो जाए, ऐसा सेटअप कर सकते हो?", "label": "hinglish", "script": "devanagari", "domain": "health_pharmacy"}
+{"text": "रिटर्न पिकअप कब आएगा", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "साइज़ छोटा है, एक्सचेंज करना है।", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "ये प्रोडक्ट डैमेज्ड आया है", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "कैश ऑन डिलीवरी का ऑप्शन क्यों नहीं दिख रहा इस बार, पहले तो हमेशा मिलता था", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "रिफंड स्टेटस?", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "पिछले हफ्ते जो जूते मंगाए थे उनकी रिटर्न रिक्वेस्ट डाली थी पर अभी तक कोई अपडेट नहीं आया", "label": "hinglish", "script": "devanagari", "domain": "shopping_returns"}
+{"text": "आज बारिश का चांस कितना है", "label": "hinglish", "script": "devanagari", "domain": "weather"}
+{"text": "कल का टेम्परेचर कितना रहेगा?", "label": "hinglish", "script": "devanagari", "domain": "weather"}
+{"text": "वेदर अपडेट दो", "label": "hinglish", "script": "devanagari", "domain": "weather"}
+{"text": "इस वीकेंड पिकनिक प्लान है, मौसम ठीक रहेगा ना?", "label": "hinglish", "script": "devanagari", "domain": "weather"}
+{"text": "एयर क्वालिटी इंडेक्स आज कितना खराब है", "label": "hinglish", "script": "devanagari", "domain": "weather"}
+{"text": "तुम्हारा फेवरेट गाना कौन सा है", "label": "hinglish", "script": "devanagari", "domain": "small_talk"}
+{"text": "बोर हो रहा हूं यार, कोई जोक सुनाओ।", "label": "hinglish", "script": "devanagari", "domain": "small_talk"}
+{"text": "थैंक यू, बहुत हेल्पफुल", "label": "hinglish", "script": "devanagari", "domain": "small_talk"}
+{"text": "गुड मॉर्निंग, आज का दिन कैसा रहेगा?", "label": "hinglish", "script": "devanagari", "domain": "small_talk"}
+{"text": "सच बताओ तुम रियल इंसान हो या बॉट, क्योंकि तुम्हारे जवाब बहुत ह्यूमन जैसे लगते हैं", "label": "hinglish", "script": "devanagari", "domain": "small_talk"}
+{"text": "बोर्ड एग्ज़ाम का टाइमटेबल कब आएगा", "label": "hinglish", "script": "devanagari", "domain": "education_exams"}
+{"text": "रिज़ल्ट डिक्लेयर हो गया क्या?", "label": "hinglish", "script": "devanagari", "domain": "education_exams"}
+{"text": "मैथ्स का सिलेबस बहुत लंबा है, रिवीज़न प्लान बना दो।", "label": "hinglish", "script": "devanagari", "domain": "education_exams"}
+{"text": "ऑनलाइन क्लास का लिंक नहीं खुल रहा", "label": "hinglish", "script": "devanagari", "domain": "education_exams"}
+{"text": "एडमिट कार्ड डाउनलोड करो", "label": "hinglish", "script": "devanagari", "domain": "education_exams"}
+{"text": "अगले महीने कॉम्पिटिटिव एग्ज़ाम है और अभी तक आधा सिलेबस भी कवर नहीं हुआ, कोई स्टडी शेड्यूल बताओ", "label": "hinglish", "script": "devanagari", "domain": "education_exams"}
+{"text": "आधार कार्ड में एड्रेस चेंज करना है", "label": "hinglish", "script": "devanagari", "domain": "government_services"}
+{"text": "पैन कार्ड लिंक हुआ या नहीं कैसे चेक करें?", "label": "hinglish", "script": "devanagari", "domain": "government_services"}
+{"text": "राशन कार्ड का स्टेटस", "label": "hinglish", "script": "devanagari", "domain": "government_services"}
+{"text": "पासपोर्ट का अपॉइंटमेंट स्लॉट अगले हफ्ते किसी भी दिन खाली है क्या, मुझे जल्दी ट्रैवल करना है", "label": "hinglish", "script": "devanagari", "domain": "government_services"}
+{"text": "वोटर आईडी में नाम की स्पेलिंग गलत छपी है, करेक्शन के लिए कौन सा फॉर्म भरना पड़ेगा?", "label": "hinglish", "script": "devanagari", "domain": "government_services"}
+{"text": "एसी सर्विसिंग के लिए किसी को भेज दो", "label": "hinglish", "script": "devanagari", "domain": "home_services"}
+{"text": "प्लंबर कब तक पहुंचेगा", "label": "hinglish", "script": "devanagari", "domain": "home_services"}
+{"text": "किचन और बाथरूम दोनों की डीप क्लीनिंग बुक करनी है शनिवार दोपहर के लिए, कितना टाइम लगेगा?", "label": "hinglish", "script": "devanagari", "domain": "home_services"}
+{"text": "वॉशिंग मशीन रिपेयर", "label": "hinglish", "script": "devanagari", "domain": "home_services"}
+{"text": "इलेक्ट्रीशियन ने आधा काम छोड़ दिया, कंप्लेंट दर्ज करो।", "label": "hinglish", "script": "devanagari", "domain": "home_services"}
+{"text": "रोमांटिक गाना प्ले करो", "label": "hinglish", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "वॉल्यूम थोड़ा कम करो", "label": "hinglish", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "नेक्स्ट सॉन्ग", "label": "hinglish", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "आज रात कौन सी मूवी देखूं, कुछ थ्रिलर सजेस्ट करो", "label": "hinglish", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "अरिजीत सिंह की प्लेलिस्ट शफल करके चला दो", "label": "hinglish", "script": "devanagari", "domain": "music_entertainment"}
+{"text": "मेरी कंप्लेंट का टिकट नंबर क्या है?", "label": "hinglish", "script": "devanagari", "domain": "complaints_support"}
+{"text": "किसी ह्यूमन एजेंट से बात करवाओ", "label": "hinglish", "script": "devanagari", "domain": "complaints_support"}
+{"text": "तीन दिन से कोई रिस्पॉन्स नहीं मिला", "label": "hinglish", "script": "devanagari", "domain": "complaints_support"}
+{"text": "ये इशू एस्केलेट करो प्लीज़", "label": "hinglish", "script": "devanagari", "domain": "complaints_support"}
+{"text": "आप लोग बार बार कॉल बैक का प्रॉमिस करते हो लेकिन कोई कॉल नहीं आता, बहुत खराब सर्विस है।", "label": "hinglish", "script": "devanagari", "domain": "complaints_support"}
+{"text": "शाम सात बजे का रिमाइंडर लगा दो", "label": "hinglish", "script": "devanagari", "domain": "reminders_family"}
+{"text": "पापा का बर्थडे आने वाला है, याद दिलाना", "label": "hinglish", "script": "devanagari", "domain": "reminders_family"}
+{"text": "मम्मी को कॉल करना है अलार्म सेट करो", "label": "hinglish", "script": "devanagari", "domain": "reminders_family"}
+{"text": "गुड़िया की पेरेंट टीचर मीटिंग कल है, नोट कर लो।", "label": "hinglish", "script": "devanagari", "domain": "reminders_family"}
+{"text": "हर रविवार दादी को वीडियो कॉल करने का रिमाइंडर डाल दो सुबह दस बजे", "label": "hinglish", "script": "devanagari", "domain": "reminders_family"}
+{"text": "आज मंडी में प्याज़ का रेट क्या है", "label": "hinglish", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "गेहूं का लेटेस्ट भाव", "label": "hinglish", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "फसल बीमा का क्लेम कैसे करें?", "label": "hinglish", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "सॉइल टेस्टिंग कहां होगी", "label": "hinglish", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "खाद की सब्सिडी का पैसा अकाउंट में आया या नहीं, स्टेटस चेक करके बताओ", "label": "hinglish", "script": "devanagari", "domain": "agriculture_mandi"}
+{"text": "कोई पार्ट टाइम जॉब है क्या", "label": "hinglish", "script": "devanagari", "domain": "jobs"}
+{"text": "रिज़्यूमे अपडेट करने में हेल्प करो", "label": "hinglish", "script": "devanagari", "domain": "jobs"}
+{"text": "इंटरव्यू है, नर्वस हूं", "label": "hinglish", "script": "devanagari", "domain": "jobs"}
+{"text": "वर्क फ्रॉम होम वाली वैकेंसी दिखाओ जिसमें सैलरी कम से कम बीस हज़ार हो और शिफ्ट दिन की हो", "label": "hinglish", "script": "devanagari", "domain": "jobs"}
+{"text": "मेरी सैलरी अभी तक क्रेडिट नहीं हुई", "label": "hinglish", "script": "devanagari", "domain": "jobs"}
+{"text": "मेरा order कब आएगा", "label": "hinglish", "script": "mixed", "domain": "food_delivery"}
+{"text": "मुझे refund चाहिए please", "label": "hinglish", "script": "mixed", "domain": "shopping_returns"}
+{"text": "UPI pin भूल गया हूं, reset कैसे करूं?", "label": "hinglish", "script": "mixed", "domain": "banking_upi"}
+{"text": "पैसे transfer किए थे लेकिन beneficiary को नहीं मिले", "label": "hinglish", "script": "mixed", "domain": "banking_upi"}
+{"text": "loan की EMI कितनी बनेगी बीस हज़ार के लिए", "label": "hinglish", "script": "mixed", "domain": "banking_upi"}
+{"text": "debit card block कर दो जल्दी", "label": "hinglish", "script": "mixed", "domain": "banking_upi"}
+{"text": "खाने में बाल निकला है complaint करनी है", "label": "hinglish", "script": "mixed", "domain": "food_delivery"}
+{"text": "आज dinner में कुछ healthy order करना है", "label": "hinglish", "script": "mixed", "domain": "food_delivery"}
+{"text": "delivery charges इतने ज़्यादा क्यों हैं?", "label": "hinglish", "script": "mixed", "domain": "food_delivery"}
+{"text": "restaurant ने मेरा order cancel कर दिया बिना बताए, अब पैसे कब वापस मिलेंगे", "label": "hinglish", "script": "mixed", "domain": "food_delivery"}
+{"text": "cab कितनी देर?", "label": "hinglish", "script": "mixed", "domain": "rides_travel"}
+{"text": "मुझे station drop कर दो, जल्दी है।", "label": "hinglish", "script": "mixed", "domain": "rides_travel"}
+{"text": "bike taxi मिलेगी क्या यहां से metro station तक, traffic बहुत है तो car से late हो जाऊंगा", "label": "hinglish", "script": "mixed", "domain": "rides_travel"}
+{"text": "driver extra मांग रहा", "label": "hinglish", "script": "mixed", "domain": "rides_travel"}
+{"text": "Goa trip के लिए hotel और flight दोनों का package दिखाओ, budget पच्चीस हज़ार तक", "label": "hinglish", "script": "mixed", "domain": "rides_travel"}
+{"text": "train कितनी late चल रही है?", "label": "hinglish", "script": "mixed", "domain": "train_flight"}
+{"text": "ticket cancel करने पर कितना refund मिलेगा", "label": "hinglish", "script": "mixed", "domain": "train_flight"}
+{"text": "flight का web check in कहां से होगा", "label": "hinglish", "script": "mixed", "domain": "train_flight"}
+{"text": "दादी साथ travel कर रही हैं तो lower berth मिल सकती है क्या, उनको ऊपर चढ़ने में problem होती है", "label": "hinglish", "script": "mixed", "domain": "train_flight"}
+{"text": "सबसे पहले वाली Rajdhani में seat है?", "label": "hinglish", "script": "mixed", "domain": "train_flight"}
+{"text": "balance कितना बचा", "label": "hinglish", "script": "mixed", "domain": "telecom_recharge"}
+{"text": "hotspot on करो", "label": "hinglish", "script": "mixed", "domain": "telecom_recharge"}
+{"text": "internet बहुत slow चल रहा है, कल से meeting में बार बार disconnect हो रहा हूं", "label": "hinglish", "script": "mixed", "domain": "telecom_recharge"}
+{"text": "postpaid में switch करना है, कोई अच्छा plan बताओ।", "label": "hinglish", "script": "mixed", "domain": "telecom_recharge"}
+{"text": "roaming charges लगेंगे क्या बाहर जाने पर", "label": "hinglish", "script": "mixed", "domain": "telecom_recharge"}
+{"text": "cough syrup कहीं available है पास में, बच्चे के लिए चाहिए और रात हो गई है", "label": "hinglish", "script": "mixed", "domain": "health_pharmacy"}
+{"text": "prescription upload कर दिया है, अब आगे क्या करना है?", "label": "hinglish", "script": "mixed", "domain": "health_pharmacy"}
+{"text": "BP check करवाना है", "label": "hinglish", "script": "mixed", "domain": "health_pharmacy"}
+{"text": "online consultation कितने का है", "label": "hinglish", "script": "mixed", "domain": "health_pharmacy"}
+{"text": "पिछले हफ्ते से हल्का fever है और सिर में भी दर्द रहता है, कौनसी medicine लूं", "label": "hinglish", "script": "mixed", "domain": "health_pharmacy"}
+{"text": "exchange offer चल रहा है क्या?", "label": "hinglish", "script": "mixed", "domain": "shopping_returns"}
+{"text": "wrong item आया है", "label": "hinglish", "script": "mixed", "domain": "shopping_returns"}
+{"text": "return window कितने दिन की है", "label": "hinglish", "script": "mixed", "domain": "shopping_returns"}
+{"text": "मेरा parcel कहां पहुंचा, tracking दिखाओ", "label": "hinglish", "script": "mixed", "domain": "shopping_returns"}
+{"text": "sale कब शुरू होगी", "label": "hinglish", "script": "mixed", "domain": "shopping_returns"}
+{"text": "आज छाता लेकर जाऊं या नहीं, forecast देखो", "label": "hinglish", "script": "mixed", "domain": "weather"}
+{"text": "humidity बहुत ज़्यादा है आज", "label": "hinglish", "script": "mixed", "domain": "weather"}
+{"text": "अगले तीन दिन का weather कैसा रहेगा?", "label": "hinglish", "script": "mixed", "domain": "weather"}
+{"text": "heatwave alert आया है क्या हमारे शहर के लिए, बच्चों को school भेजना safe रहेगा या नहीं", "label": "hinglish", "script": "mixed", "domain": "weather"}
+{"text": "तुम कैसे हो, मेरा mood थोड़ा off है।", "label": "hinglish", "script": "mixed", "domain": "small_talk"}
+{"text": "कुछ interesting बताओ", "label": "hinglish", "script": "mixed", "domain": "small_talk"}
+{"text": "तुमसे बात करके अच्छा लगा bye", "label": "hinglish", "script": "mixed", "domain": "small_talk"}
+{"text": "weekend पर क्या करूं कुछ idea दो, ना ज़्यादा खर्चा हो और घर से बहुत दूर भी ना जाना पड़े", "label": "hinglish", "script": "mixed", "domain": "small_talk"}
+{"text": "exam की date sheet आ गई क्या?", "label": "hinglish", "script": "mixed", "domain": "education_exams"}
+{"text": "physics के notes भेजो", "label": "hinglish", "script": "mixed", "domain": "education_exams"}
+{"text": "मुझे scholarship के लिए apply करना है", "label": "hinglish", "script": "mixed", "domain": "education_exams"}
+{"text": "कल का test postpone हो गया क्या", "label": "hinglish", "script": "mixed", "domain": "education_exams"}
+{"text": "college admission की last date क्या है, form भरना है और fees भी जमा करनी है", "label": "hinglish", "script": "mixed", "domain": "education_exams"}
+{"text": "आधार से mobile number link करना है", "label": "hinglish", "script": "mixed", "domain": "government_services"}
+{"text": "PAN card apply करने में कितने दिन लगते हैं?", "label": "hinglish", "script": "mixed", "domain": "government_services"}
+{"text": "राशन कार्ड में नया नाम add करना है", "label": "hinglish", "script": "mixed", "domain": "government_services"}
+{"text": "pension का status बताओ", "label": "hinglish", "script": "mixed", "domain": "government_services"}
+{"text": "birth certificate बनवाने के लिए कौन कौन से documents लगते हैं, process थोड़ा detail में समझाओ", "label": "hinglish", "script": "mixed", "domain": "government_services"}
+{"text": "AC से पानी leak हो रहा है", "label": "hinglish", "script": "mixed", "domain": "home_services"}
+{"text": "carpenter चाहिए कल", "label": "hinglish", "script": "mixed", "domain": "home_services"}
+{"text": "pest control का charge कितना है?", "label": "hinglish", "script": "mixed", "domain": "home_services"}
+{"text": "geyser ठीक करो urgent", "label": "hinglish", "script": "mixed", "domain": "home_services"}
+{"text": "painting का quotation भेज दो दो कमरों का", "label": "hinglish", "script": "mixed", "domain": "home_services"}
+{"text": "कोई old song लगाओ", "label": "hinglish", "script": "mixed", "domain": "music_entertainment"}
+{"text": "ये गाना repeat पर डाल दो", "label": "hinglish", "script": "mixed", "domain": "music_entertainment"}
+{"text": "नई web series कौन सी आई है?", "label": "hinglish", "script": "mixed", "domain": "music_entertainment"}
+{"text": "cricket का score क्या हुआ", "label": "hinglish", "script": "mixed", "domain": "music_entertainment"}
+{"text": "रात को सोते समय soft music चला देना और timer तीस मिनट का रख देना ताकि अपने आप बंद हो जाए", "label": "hinglish", "script": "mixed", "domain": "music_entertainment"}
+{"text": "मुझे आपके manager से बात करनी है क्योंकि पिछले तीन calls में किसी ने भी proper solution नहीं दिया", "label": "hinglish", "script": "mixed", "domain": "complaints_support"}
+{"text": "complaint register हो गई या नहीं", "label": "hinglish", "script": "mixed", "domain": "complaints_support"}
+{"text": "आपका app बार बार crash हो रहा है।", "label": "hinglish", "script": "mixed", "domain": "complaints_support"}
+{"text": "मेरा issue अभी तक resolve नहीं हुआ", "label": "hinglish", "script": "mixed", "domain": "complaints_support"}
+{"text": "दो हफ्ते पहले complaint डाली थी, हर बार नया agent आता है और फिर से सब explain करना पड़ता है", "label": "hinglish", "script": "mixed", "domain": "complaints_support"}
+{"text": "कल सुबह पांच बजे का alarm लगाओ", "label": "hinglish", "script": "mixed", "domain": "reminders_family"}
+{"text": "दीदी की शादी की shopping list बना दो", "label": "hinglish", "script": "mixed", "domain": "reminders_family"}
+{"text": "दवाई लेने का reminder हर रात नौ बजे", "label": "hinglish", "script": "mixed", "domain": "reminders_family"}
+{"text": "बच्चों का school pickup याद दिलाना तीन बजे", "label": "hinglish", "script": "mixed", "domain": "reminders_family"}
+{"text": "मंडी rate बताओ", "label": "hinglish", "script": "mixed", "domain": "agriculture_mandi"}
+{"text": "tractor किराए पर कहां मिलेगा?", "label": "hinglish", "script": "mixed", "domain": "agriculture_mandi"}
+{"text": "इस बार बारिश कम हुई है, irrigation के लिए कोई government scheme है क्या", "label": "hinglish", "script": "mixed", "domain": "agriculture_mandi"}
+{"text": "कपास की price आज कितनी है", "label": "hinglish", "script": "mixed", "domain": "agriculture_mandi"}
+{"text": "fresher के लिए कोई job है?", "label": "hinglish", "script": "mixed", "domain": "jobs"}
+{"text": "interview के लिए कौन से questions prepare करूं", "label": "hinglish", "script": "mixed", "domain": "jobs"}
+{"text": "offer letter नहीं आया", "label": "hinglish", "script": "mixed", "domain": "jobs"}
+{"text": "मुझे delivery partner बनना है, joining process क्या है और पहली salary कब मिलेगी", "label": "hinglish", "script": "mixed", "domain": "jobs"}

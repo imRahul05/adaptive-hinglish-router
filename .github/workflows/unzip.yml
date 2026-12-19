@@ -1,0 +1,41 @@
+name: Extract project archive
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract archive into repository root
+        run: |
+          set -euo pipefail
+          ZIP="adaptive-hinglish-router-71e52ac2.zip"
+          echo "Archive contents:"
+          unzip -l "$ZIP"
+          rm -rf /tmp/extract
+          mkdir -p /tmp/extract
+          unzip -q "$ZIP" -d /tmp/extract
+          rm -rf /tmp/extract/__MACOSX
+          find /tmp/extract -name '.DS_Store' -delete
+          mapfile -t ENTRIES < <(find /tmp/extract -mindepth 1 -maxdepth 1 ! -name '.git' -print)
+          SRC="/tmp/extract"
+          if [ "${#ENTRIES[@]}" -eq 1 ] && [ -d "${ENTRIES[0]}" ]; then
+            BASE="$(basename "${ENTRIES[0]}")"
+            if [[ "$BASE" == adaptive-hinglish-router* ]] || ls "${ENTRIES[0]}"/README* >/dev/null 2>&1 || [ -f "${ENTRIES[0]}/package.json" ] || [ -f "${ENTRIES[0]}/pyproject.toml" ] || [ -f "${ENTRIES[0]}/requirements.txt" ]; then
+              SRC="${ENTRIES[0]}"
+            fi
+          fi
+          echo "Using source: $SRC"
+          find "$SRC" -mindepth 1 -maxdepth 2 -print | sort
+          rsync -a --exclude '.git' --exclude '__MACOSX' --exclude '.DS_Store' "$SRC"/ ./
+          rm -f "$ZIP"
+          rm -f .github/workflows/unzip.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+          git config user.name "imRahul05"
+          git config user.email "imRahul05@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Add adaptive-hinglish-router files"
+          git push
